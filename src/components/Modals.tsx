@@ -77,6 +77,7 @@ export function TradeModal({ trade, player, onConfirm, onUseCard }: TradeModalPr
 
           {trade.buyStock && (
             <div className="trade-box buy">
+              <div className="badge-burst">{trade.action === 'SWAP' ? 'NEW!' : 'BUY!'}</div>
               <span className="trade-box-tag buy">
                 新規購入 (BUY){trade.buyStock.discounted ? ' 20%OFF!' : ''}
               </span>
@@ -366,7 +367,7 @@ export function CheckpointModal({
           <p className="checkpoint-desc">{checkpoint.description}</p>
         </div>
 
-        <button type="button" className="btn-white" style={{ height: 50 }} onClick={onAccept}>
+        <button type="button" className="btn-danger-red" onClick={onAccept}>
           📄 そのまま受け入れる（実データ通り反映）
         </button>
 

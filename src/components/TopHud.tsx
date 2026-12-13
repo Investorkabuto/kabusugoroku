@@ -23,7 +23,6 @@ export function TopHud({ currentYm, player, news }: TopHudProps) {
     <header className="top-hud">
       <div className="hud-row-top">
         <div className="hud-calendar">
-          <span>📅</span>
           <span>{formatYmJa(currentYm)}</span>
         </div>
 
@@ -66,7 +65,6 @@ export function TopHud({ currentYm, player, news }: TopHudProps) {
       </div>
 
       <div className="hud-ticker">
-        <span className="ticker-badge">NEWS</span>
         <span className="ticker-text">{news}</span>
       </div>
 
