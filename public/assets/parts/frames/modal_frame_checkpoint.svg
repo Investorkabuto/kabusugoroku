@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 800" width="640" height="800" fill="none">
+<defs>
+<linearGradient id="goldGrad" x1="0" y1="0" x2="0" y2="1">
+  <stop offset="0%" stop-color="#FFF3B0"/>
+  <stop offset="28%" stop-color="#F6C945"/>
+  <stop offset="72%" stop-color="#D4951A"/>
+  <stop offset="100%" stop-color="#9A640A"/>
+</linearGradient>
+<linearGradient id="goldInner" x1="0" y1="0" x2="1" y2="1">
+  <stop offset="0%" stop-color="#FCE38A"/>
+  <stop offset="50%" stop-color="#E5A924"/>
+  <stop offset="100%" stop-color="#B87A10"/>
+</linearGradient>
+<linearGradient id="creamBg" x1="0" y1="0" x2="0" y2="1">
+  <stop offset="0%" stop-color="#FFFDF5"/>
+  <stop offset="100%" stop-color="#F7EED7"/>
+</linearGradient>
+<filter id="softShadow" x="-10%" y="-10%" width="120%" height="125%">
+  <feDropShadow dx="0" dy="5" stdDeviation="5" flood-color="#2B1B06" flood-opacity="0.28"/>
+</filter>
+
+    <linearGradient id="cpOuter" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#E53935"/>
+      <stop offset="50%" stop-color="#9B111E"/>
+      <stop offset="100%" stop-color="#4A0710"/>
+    </linearGradient>
+    <linearGradient id="cpInner" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#2B1620"/>
+      <stop offset="100%" stop-color="#170B12"/>
+    </linearGradient>
+    <pattern id="warnStripe" width="28" height="28" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <rect width="14" height="28" fill="#F5B700" opacity="0.85"/>
+      <rect x="14" width="14" height="28" fill="#1F1216" opacity="0.85"/>
+    </pattern>
+    </defs>
+
+    <g filter="url(#softShadow)">
+      <rect x="12" y="12" width="616" height="776" rx="34" fill="url(#cpOuter)" stroke="#F6C945" stroke-width="5"/>
+      <rect x="24" y="24" width="592" height="752" rx="26" fill="url(#cpInner)" stroke="#E53935" stroke-width="3"/>
+      <rect x="34" y="34" width="572" height="18" rx="8" fill="url(#warnStripe)"/>
+      <rect x="34" y="748" width="572" height="18" rx="8" fill="url(#warnStripe)"/>
+      <rect x="34" y="60" width="572" height="680" rx="16" fill="none" stroke="#F6C945" stroke-width="2" opacity="0.45"/>
+      <circle cx="42" cy="42" r="10" fill="url(#goldGrad)" stroke="#7A4E06" stroke-width="2"/><circle cx="40" cy="40" r="3.2" fill="#FFF8D6" opacity="0.9"/>
+<circle cx="598" cy="42" r="10" fill="url(#goldGrad)" stroke="#7A4E06" stroke-width="2"/><circle cx="596" cy="40" r="3.2" fill="#FFF8D6" opacity="0.9"/>
+<circle cx="42" cy="758" r="10" fill="url(#goldGrad)" stroke="#7A4E06" stroke-width="2"/><circle cx="40" cy="756" r="3.2" fill="#FFF8D6" opacity="0.9"/>
+<circle cx="598" cy="758" r="10" fill="url(#goldGrad)" stroke="#7A4E06" stroke-width="2"/><circle cx="596" cy="756" r="3.2" fill="#FFF8D6" opacity="0.9"/>
+    </g>
+    
+</svg>

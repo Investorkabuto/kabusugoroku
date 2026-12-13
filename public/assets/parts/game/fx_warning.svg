@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160" fill="none">
+<defs>
+<linearGradient id="goldGrad" x1="0" y1="0" x2="0" y2="1">
+  <stop offset="0%" stop-color="#FFF3B0"/>
+  <stop offset="28%" stop-color="#F6C945"/>
+  <stop offset="72%" stop-color="#D4951A"/>
+  <stop offset="100%" stop-color="#9A640A"/>
+</linearGradient>
+<linearGradient id="goldInner" x1="0" y1="0" x2="1" y2="1">
+  <stop offset="0%" stop-color="#FCE38A"/>
+  <stop offset="50%" stop-color="#E5A924"/>
+  <stop offset="100%" stop-color="#B87A10"/>
+</linearGradient>
+<linearGradient id="creamBg" x1="0" y1="0" x2="0" y2="1">
+  <stop offset="0%" stop-color="#FFFDF5"/>
+  <stop offset="100%" stop-color="#F7EED7"/>
+</linearGradient>
+<filter id="softShadow" x="-10%" y="-10%" width="120%" height="125%">
+  <feDropShadow dx="0" dy="5" stdDeviation="5" flood-color="#2B1B06" flood-opacity="0.28"/>
+</filter>
+
+    <linearGradient id="wnGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FF574D"/>
+      <stop offset="100%" stop-color="#B81212"/>
+    </linearGradient>
+    </defs>
+
+    <g filter="url(#softShadow)">
+      <path d="M80 16 L146 134 Q150 142 140 142 L20 142 Q10 142 14 134 Z"
+            fill="url(#wnGrad)" stroke="url(#goldGrad)" stroke-width="7" stroke-linejoin="round"/>
+      <path d="M80 34 L132 128 L28 128 Z" fill="#FFE066" opacity="0.22"/>
+      <rect x="72" y="54" width="16" height="44" rx="8" fill="#FFFDF5"/>
+      <circle cx="80" cy="116" r="9.5" fill="#FFFDF5"/>
+    </g>
+    
+</svg>

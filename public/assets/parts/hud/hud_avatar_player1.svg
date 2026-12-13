@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" fill="none">
+<defs>
+<linearGradient id="goldGrad" x1="0" y1="0" x2="0" y2="1">
+  <stop offset="0%" stop-color="#FFF3B0"/>
+  <stop offset="28%" stop-color="#F6C945"/>
+  <stop offset="72%" stop-color="#D4951A"/>
+  <stop offset="100%" stop-color="#9A640A"/>
+</linearGradient>
+<linearGradient id="goldInner" x1="0" y1="0" x2="1" y2="1">
+  <stop offset="0%" stop-color="#FCE38A"/>
+  <stop offset="50%" stop-color="#E5A924"/>
+  <stop offset="100%" stop-color="#B87A10"/>
+</linearGradient>
+<linearGradient id="creamBg" x1="0" y1="0" x2="0" y2="1">
+  <stop offset="0%" stop-color="#FFFDF5"/>
+  <stop offset="100%" stop-color="#F7EED7"/>
+</linearGradient>
+<filter id="softShadow" x="-10%" y="-10%" width="120%" height="125%">
+  <feDropShadow dx="0" dy="5" stdDeviation="5" flood-color="#2B1B06" flood-opacity="0.28"/>
+</filter>
+
+    <linearGradient id="avBg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#8DD3FF"/>
+      <stop offset="100%" stop-color="#3B8CE2"/>
+    </linearGradient>
+    <clipPath id="avClip"><circle cx="64" cy="64" r="54"/></clipPath>
+    </defs>
+
+    <g filter="url(#softShadow)">
+      <circle cx="64" cy="64" r="58" fill="url(#goldGrad)" stroke="#7A4E06" stroke-width="3.5"/>
+      <circle cx="64" cy="64" r="53" fill="url(#avBg)"/>
+      <g clip-path="url(#avClip)">
+        <!-- Suit shoulders -->
+        <path d="M22 122 Q28 92 64 92 Q100 92 106 122 Z" fill="#233B6E" stroke="#142342" stroke-width="3"/>
+        <!-- Shirt & red tie -->
+        <polygon points="52,92 64,114 76,92" fill="#FFFFFF"/>
+        <polygon points="60,95 68,95 66,116 64,120 62,116" fill="#E03131"/>
+        <!-- Neck & Head -->
+        <rect x="57" y="80" width="14" height="14" rx="5" fill="#FFD6B0"/>
+        <circle cx="64" cy="58" r="26" fill="#FFE0BD" stroke="#C98D5B" stroke-width="2.5"/>
+        <!-- Hair -->
+        <path d="M36 56 Q36 28 64 26 Q92 28 92 56 Q86 42 74 42 Q64 46 52 42 Q42 42 36 56 Z" fill="#4A2E1B" stroke="#2D1A0E" stroke-width="2.5" stroke-linejoin="round"/>
+        <!-- Eyes & cheerful smile -->
+        <circle cx="54" cy="58" r="3.5" fill="#2B1B12"/>
+        <circle cx="74" cy="58" r="3.5" fill="#2B1B12"/>
+        <circle cx="53" cy="56.8" r="1.2" fill="#FFFFFF"/>
+        <circle cx="73" cy="56.8" r="1.2" fill="#FFFFFF"/>
+        <ellipse cx="47" cy="64" rx="4" ry="2.2" fill="#FF9E9E" opacity="0.6"/>
+        <ellipse cx="81" cy="64" rx="4" ry="2.2" fill="#FF9E9E" opacity="0.6"/>
+        <path d="M56 68 Q64 76 72 68" stroke="#A64B2A" stroke-width="3" stroke-linecap="round" fill="none"/>
+      </g>
+    </g>
+    
+</svg>

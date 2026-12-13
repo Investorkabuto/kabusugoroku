@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 112" width="160" height="112" fill="none">
+<defs>
+<linearGradient id="goldGrad" x1="0" y1="0" x2="0" y2="1">
+  <stop offset="0%" stop-color="#FFF3B0"/>
+  <stop offset="28%" stop-color="#F6C945"/>
+  <stop offset="72%" stop-color="#D4951A"/>
+  <stop offset="100%" stop-color="#9A640A"/>
+</linearGradient>
+<linearGradient id="goldInner" x1="0" y1="0" x2="1" y2="1">
+  <stop offset="0%" stop-color="#FCE38A"/>
+  <stop offset="50%" stop-color="#E5A924"/>
+  <stop offset="100%" stop-color="#B87A10"/>
+</linearGradient>
+<linearGradient id="creamBg" x1="0" y1="0" x2="0" y2="1">
+  <stop offset="0%" stop-color="#FFFDF5"/>
+  <stop offset="100%" stop-color="#F7EED7"/>
+</linearGradient>
+<filter id="softShadow" x="-10%" y="-10%" width="120%" height="125%">
+  <feDropShadow dx="0" dy="5" stdDeviation="5" flood-color="#2B1B06" flood-opacity="0.28"/>
+</filter>
+
+        <linearGradient id="tileTop" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0%" stop-color="#FFE266"/>
+          <stop offset="100%" stop-color="#E59E12"/>
+        </linearGradient>
+        </defs>
+
+        <g filter="url(#softShadow)">
+          <!-- Left & Right 3D extruded bevel -->
+          <polygon points="12,50 80,88 80,104 12,66" fill="#B57808"/>
+          <polygon points="148,50 80,88 80,104 148,66" fill="#8C5B04"/>
+          <!-- Top diamond face -->
+          <polygon points="80,10 148,50 80,90 12,50" fill="url(#tileTop)" stroke="#FFF8D1" stroke-width="5" stroke-linejoin="round"/>
+          <!-- Inner gloss rim -->
+          <polygon points="80,17 137,50 80,83 23,50" fill="none" stroke="#FFFFFF" stroke-width="2" opacity="0.45"/>
+          
+    <g transform="translate(80, 49)">
+      <g transform="rotate(-12)">
+        <rect x="-18" y="-16" width="22" height="30" rx="4" fill="#FFFFFF" stroke="#9A5B04" stroke-width="2.2"/>
+        <polygon points="-7,-6 -1,-1 -7,4 -13,-1" fill="#2B6BD1"/>
+      </g>
+      <g transform="rotate(14)">
+        <rect x="-2" y="-15" width="22" height="30" rx="4" fill="#FFFFFF" stroke="#9A5B04" stroke-width="2.2"/>
+        <circle cx="9" cy="0" r="5" fill="#E03131"/>
+      </g>
+    </g>
+    
+        </g>
+        
+</svg>

@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" fill="none">
+<defs>
+<linearGradient id="goldGrad" x1="0" y1="0" x2="0" y2="1">
+  <stop offset="0%" stop-color="#FFF3B0"/>
+  <stop offset="28%" stop-color="#F6C945"/>
+  <stop offset="72%" stop-color="#D4951A"/>
+  <stop offset="100%" stop-color="#9A640A"/>
+</linearGradient>
+<linearGradient id="goldInner" x1="0" y1="0" x2="1" y2="1">
+  <stop offset="0%" stop-color="#FCE38A"/>
+  <stop offset="50%" stop-color="#E5A924"/>
+  <stop offset="100%" stop-color="#B87A10"/>
+</linearGradient>
+<linearGradient id="creamBg" x1="0" y1="0" x2="0" y2="1">
+  <stop offset="0%" stop-color="#FFFDF5"/>
+  <stop offset="100%" stop-color="#F7EED7"/>
+</linearGradient>
+<filter id="softShadow" x="-10%" y="-10%" width="120%" height="125%">
+  <feDropShadow dx="0" dy="5" stdDeviation="5" flood-color="#2B1B06" flood-opacity="0.28"/>
+</filter>
+
+    <linearGradient id="leather" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#C67D3E"/>
+      <stop offset="55%" stop-color="#9B5621"/>
+      <stop offset="100%" stop-color="#6B3710"/>
+    </linearGradient>
+    <linearGradient id="leatherFlap" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#DC9250"/>
+      <stop offset="100%" stop-color="#A35D24"/>
+    </linearGradient>
+    </defs>
+
+    <g filter="url(#softShadow)">
+      <!-- Handle -->
+      <path d="M44 38 L44 26 Q44 18 52 18 L76 18 Q84 18 84 26 L84 38" stroke="#6B3710" stroke-width="10" stroke-linecap="round" fill="none"/>
+      <path d="M44 38 L44 26 Q44 18 52 18 L76 18 Q84 18 84 26 L84 38" stroke="#C67D3E" stroke-width="5" stroke-linecap="round" fill="none"/>
+      <!-- Body -->
+      <rect x="14" y="38" width="100" height="74" rx="14" fill="url(#leather)" stroke="#4A2307" stroke-width="4"/>
+      <!-- Top flap -->
+      <path d="M14 50 Q14 38 26 38 L102 38 Q114 38 114 50 L114 66 Q64 78 14 66 Z" fill="url(#leatherFlap)" stroke="#4A2307" stroke-width="3.5"/>
+      <!-- Gold straps & clasp -->
+      <rect x="30" y="42" width="10" height="66" rx="4" fill="#7D4114" stroke="#4A2307" stroke-width="2"/>
+      <rect x="88" y="42" width="10" height="66" rx="4" fill="#7D4114" stroke="#4A2307" stroke-width="2"/>
+      <rect x="54" y="60" width="20" height="18" rx="4" fill="url(#goldGrad)" stroke="#6E4505" stroke-width="2.5"/>
+      <circle cx="64" cy="69" r="3" fill="#6E4505"/>
+    </g>
+    
+</svg>

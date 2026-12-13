@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 112" width="160" height="112" fill="none">
+<defs>
+<linearGradient id="goldGrad" x1="0" y1="0" x2="0" y2="1">
+  <stop offset="0%" stop-color="#FFF3B0"/>
+  <stop offset="28%" stop-color="#F6C945"/>
+  <stop offset="72%" stop-color="#D4951A"/>
+  <stop offset="100%" stop-color="#9A640A"/>
+</linearGradient>
+<linearGradient id="goldInner" x1="0" y1="0" x2="1" y2="1">
+  <stop offset="0%" stop-color="#FCE38A"/>
+  <stop offset="50%" stop-color="#E5A924"/>
+  <stop offset="100%" stop-color="#B87A10"/>
+</linearGradient>
+<linearGradient id="creamBg" x1="0" y1="0" x2="0" y2="1">
+  <stop offset="0%" stop-color="#FFFDF5"/>
+  <stop offset="100%" stop-color="#F7EED7"/>
+</linearGradient>
+<filter id="softShadow" x="-10%" y="-10%" width="120%" height="125%">
+  <feDropShadow dx="0" dy="5" stdDeviation="5" flood-color="#2B1B06" flood-opacity="0.28"/>
+</filter>
+
+        <linearGradient id="tileTop" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0%" stop-color="#FF6359"/>
+          <stop offset="100%" stop-color="#CC1E1E"/>
+        </linearGradient>
+        </defs>
+
+        <g filter="url(#softShadow)">
+          <!-- Left & Right 3D extruded bevel -->
+          <polygon points="12,50 80,88 80,104 12,66" fill="#991212"/>
+          <polygon points="148,50 80,88 80,104 148,66" fill="#750B0B"/>
+          <!-- Top diamond face -->
+          <polygon points="80,10 148,50 80,90 12,50" fill="url(#tileTop)" stroke="#FFE4E0" stroke-width="5" stroke-linejoin="round"/>
+          <!-- Inner gloss rim -->
+          <polygon points="80,17 137,50 80,83 23,50" fill="none" stroke="#FFFFFF" stroke-width="2" opacity="0.45"/>
+          
+    <path d="M62 62 L84 40 L74 32 L100 28 L96 54 L88 46 L68 66 Z"
+          fill="#FFFFFF" stroke="#8C1010" stroke-width="3" stroke-linejoin="round"/>
+    
+        </g>
+        
+</svg>

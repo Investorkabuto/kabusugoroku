@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 440" width="320" height="440" fill="none">
+<defs>
+<linearGradient id="goldGrad" x1="0" y1="0" x2="0" y2="1">
+  <stop offset="0%" stop-color="#FFF3B0"/>
+  <stop offset="28%" stop-color="#F6C945"/>
+  <stop offset="72%" stop-color="#D4951A"/>
+  <stop offset="100%" stop-color="#9A640A"/>
+</linearGradient>
+<linearGradient id="goldInner" x1="0" y1="0" x2="1" y2="1">
+  <stop offset="0%" stop-color="#FCE38A"/>
+  <stop offset="50%" stop-color="#E5A924"/>
+  <stop offset="100%" stop-color="#B87A10"/>
+</linearGradient>
+<linearGradient id="creamBg" x1="0" y1="0" x2="0" y2="1">
+  <stop offset="0%" stop-color="#FFFDF5"/>
+  <stop offset="100%" stop-color="#F7EED7"/>
+</linearGradient>
+<filter id="softShadow" x="-10%" y="-10%" width="120%" height="125%">
+  <feDropShadow dx="0" dy="5" stdDeviation="5" flood-color="#2B1B06" flood-opacity="0.28"/>
+</filter>
+
+        <linearGradient id="cfMain" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0%" stop-color="#2B8AC6"/>
+          <stop offset="100%" stop-color="#175587"/>
+        </linearGradient>
+        <linearGradient id="cfBox" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0%" stop-color="#E6F7F5"/>
+          <stop offset="100%" stop-color="#B5E3DC"/>
+        </linearGradient>
+        </defs>
+
+        <g filter="url(#softShadow)">
+          <rect x="10" y="10" width="300" height="420" rx="26" fill="url(#cfMain)" stroke="url(#goldGrad)" stroke-width="6"/>
+          <!-- Header title bar area (blank) -->
+          <rect x="26" y="26" width="268" height="46" rx="14" fill="#FFFFFF" opacity="0.92" stroke="url(#goldGrad)" stroke-width="2.5"/>
+          <!-- Illustration window (blank) -->
+          <rect x="26" y="84" width="268" height="176" rx="16" fill="url(#cfBox)" stroke="url(#goldGrad)" stroke-width="3.5"/>
+          <!-- Description box (blank) -->
+          <rect x="26" y="274" width="268" height="136" rx="16" fill="#FFFDF6" stroke="url(#goldGrad)" stroke-width="3"/>
+          <!-- Top-left type gem -->
+          <circle cx="38" cy="49" r="14" fill="#1E9C82" stroke="#FFFFFF" stroke-width="3"/>
+          <circle cx="22" cy="22" r="6" fill="url(#goldGrad)" stroke="#7A4E06" stroke-width="2"/><circle cx="20" cy="20" r="2.0" fill="#FFF8D6" opacity="0.9"/>
+<circle cx="298" cy="22" r="6" fill="url(#goldGrad)" stroke="#7A4E06" stroke-width="2"/><circle cx="296" cy="20" r="2.0" fill="#FFF8D6" opacity="0.9"/>
+<circle cx="22" cy="418" r="6" fill="url(#goldGrad)" stroke="#7A4E06" stroke-width="2"/><circle cx="20" cy="416" r="2.0" fill="#FFF8D6" opacity="0.9"/>
+<circle cx="298" cy="418" r="6" fill="url(#goldGrad)" stroke="#7A4E06" stroke-width="2"/><circle cx="296" cy="416" r="2.0" fill="#FFF8D6" opacity="0.9"/>
+        </g>
+        
+</svg>

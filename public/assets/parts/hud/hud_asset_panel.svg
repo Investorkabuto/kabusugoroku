@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 120" width="380" height="120" fill="none">
+<defs>
+<linearGradient id="goldGrad" x1="0" y1="0" x2="0" y2="1">
+  <stop offset="0%" stop-color="#FFF3B0"/>
+  <stop offset="28%" stop-color="#F6C945"/>
+  <stop offset="72%" stop-color="#D4951A"/>
+  <stop offset="100%" stop-color="#9A640A"/>
+</linearGradient>
+<linearGradient id="goldInner" x1="0" y1="0" x2="1" y2="1">
+  <stop offset="0%" stop-color="#FCE38A"/>
+  <stop offset="50%" stop-color="#E5A924"/>
+  <stop offset="100%" stop-color="#B87A10"/>
+</linearGradient>
+<linearGradient id="creamBg" x1="0" y1="0" x2="0" y2="1">
+  <stop offset="0%" stop-color="#FFFDF5"/>
+  <stop offset="100%" stop-color="#F7EED7"/>
+</linearGradient>
+<filter id="softShadow" x="-10%" y="-10%" width="120%" height="125%">
+  <feDropShadow dx="0" dy="5" stdDeviation="5" flood-color="#2B1B06" flood-opacity="0.28"/>
+</filter>
+
+    <linearGradient id="pigPink" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFB6C1"/>
+      <stop offset="100%" stop-color="#E67E92"/>
+    </linearGradient>
+    </defs>
+
+    <g filter="url(#softShadow)">
+      <rect x="26" y="16" width="344" height="90" rx="42" fill="url(#creamBg)" stroke="url(#goldGrad)" stroke-width="5"/>
+      <rect x="34" y="23" width="328" height="30" rx="15" fill="#FFFFFF" opacity="0.5"/>
+      <!-- Gold Coin emblem -->
+      <circle cx="56" cy="58" r="38" fill="url(#goldGrad)" stroke="#8F5504" stroke-width="4"/>
+      <circle cx="56" cy="58" r="29" fill="#FCE07A" stroke="#C98810" stroke-width="2.5"/>
+      <!-- Yen symbol drawn as pure vector paths (no text element) -->
+      <path d="M44 43 L56 59 L68 43 M56 59 L56 76 M45 62 L67 62 M45 69 L67 69" stroke="#9A5B04" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+      <!-- Cute mini piggy bank overlapping bottom-right of coin -->
+      <g transform="translate(68, 58)">
+        <ellipse cx="22" cy="22" rx="19" ry="15" fill="url(#pigPink)" stroke="#9C4355" stroke-width="2.5"/>
+        <ellipse cx="40" cy="23" rx="6" ry="5" fill="#FFCBD4" stroke="#9C4355" stroke-width="2"/>
+        <circle cx="39" cy="22" r="1.2" fill="#7A2E3D"/>
+        <circle cx="42" cy="22" r="1.2" fill="#7A2E3D"/>
+        <polygon points="12,10 18,4 20,12" fill="url(#pigPink)" stroke="#9C4355" stroke-width="2" stroke-linejoin="round"/>
+        <circle cx="29" cy="18" r="2.2" fill="#3B1A22"/>
+        <rect x="16" y="10" width="10" height="3" rx="1.5" fill="#7A2E3D"/>
+        <rect x="11" y="34" width="5" height="6" rx="2" fill="#E67E92" stroke="#9C4355" stroke-width="2"/>
+        <rect x="27" y="34" width="5" height="6" rx="2" fill="#E67E92" stroke="#9C4355" stroke-width="2"/>
+      </g>
+    </g>
+    
+</svg>

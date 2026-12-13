@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 120" width="520" height="120" fill="none">
+<defs>
+<linearGradient id="goldGrad" x1="0" y1="0" x2="0" y2="1">
+  <stop offset="0%" stop-color="#FFF3B0"/>
+  <stop offset="28%" stop-color="#F6C945"/>
+  <stop offset="72%" stop-color="#D4951A"/>
+  <stop offset="100%" stop-color="#9A640A"/>
+</linearGradient>
+<linearGradient id="goldInner" x1="0" y1="0" x2="1" y2="1">
+  <stop offset="0%" stop-color="#FCE38A"/>
+  <stop offset="50%" stop-color="#E5A924"/>
+  <stop offset="100%" stop-color="#B87A10"/>
+</linearGradient>
+<linearGradient id="creamBg" x1="0" y1="0" x2="0" y2="1">
+  <stop offset="0%" stop-color="#FFFDF5"/>
+  <stop offset="100%" stop-color="#F7EED7"/>
+</linearGradient>
+<filter id="softShadow" x="-10%" y="-10%" width="120%" height="125%">
+  <feDropShadow dx="0" dy="5" stdDeviation="5" flood-color="#2B1B06" flood-opacity="0.28"/>
+</filter>
+
+        <linearGradient id="ribMain" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0%" stop-color="#F24C3D"/>
+          <stop offset="55%" stop-color="#B81D13"/>
+          <stop offset="100%" stop-color="#7D0F09"/>
+        </linearGradient>
+        </defs>
+
+        <g filter="url(#softShadow)">
+          <!-- Left tail -->
+          <path d="M14 42 L76 34 L76 104 L14 96 L36 69 Z" fill="#7D0F09" stroke="url(#goldGrad)" stroke-width="3.5" stroke-linejoin="round"/>
+          <!-- Right tail -->
+          <path d="M506 42 L444 34 L444 104 L506 96 L484 69 Z" fill="#7D0F09" stroke="url(#goldGrad)" stroke-width="3.5" stroke-linejoin="round"/>
+          <!-- Fold shadows -->
+          <polygon points="56,94 82,84 82,104" fill="#1A0B05" opacity="0.45"/>
+          <polygon points="464,94 438,84 438,104" fill="#1A0B05" opacity="0.45"/>
+          <!-- Main arched banner -->
+          <path d="M62 24 Q260.0 4 458 24 L466 92 Q260.0 76 54 92 Z" fill="url(#ribMain)" stroke="url(#goldGrad)" stroke-width="5" stroke-linejoin="round"/>
+          <!-- Top glossy highlight -->
+          <path d="M76 31 Q260.0 14 444 31 L446 45 Q260.0 30 74 45 Z" fill="#FFFFFF" opacity="0.22"/>
+        </g>
+        
+</svg>

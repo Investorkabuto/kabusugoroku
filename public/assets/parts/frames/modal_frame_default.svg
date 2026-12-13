@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 800" width="640" height="800" fill="none">
+<defs>
+<linearGradient id="goldGrad" x1="0" y1="0" x2="0" y2="1">
+  <stop offset="0%" stop-color="#FFF3B0"/>
+  <stop offset="28%" stop-color="#F6C945"/>
+  <stop offset="72%" stop-color="#D4951A"/>
+  <stop offset="100%" stop-color="#9A640A"/>
+</linearGradient>
+<linearGradient id="goldInner" x1="0" y1="0" x2="1" y2="1">
+  <stop offset="0%" stop-color="#FCE38A"/>
+  <stop offset="50%" stop-color="#E5A924"/>
+  <stop offset="100%" stop-color="#B87A10"/>
+</linearGradient>
+<linearGradient id="creamBg" x1="0" y1="0" x2="0" y2="1">
+  <stop offset="0%" stop-color="#FFFDF5"/>
+  <stop offset="100%" stop-color="#F7EED7"/>
+</linearGradient>
+<filter id="softShadow" x="-10%" y="-10%" width="120%" height="125%">
+  <feDropShadow dx="0" dy="5" stdDeviation="5" flood-color="#2B1B06" flood-opacity="0.28"/>
+</filter>
+</defs>
+
+    <g filter="url(#softShadow)">
+      <rect x="12" y="12" width="616" height="776" rx="34" fill="url(#goldGrad)" stroke="#7A4E06" stroke-width="4"/>
+      <rect x="24" y="24" width="592" height="752" rx="26" fill="url(#creamBg)" stroke="#E3C374" stroke-width="3"/>
+      <rect x="34" y="34" width="572" height="732" rx="20" fill="none" stroke="#E8CFA0" stroke-width="2" stroke-dasharray="10 6"/>
+      <path d="M36 52 Q36 36 52 36 L100 36 M540 36 L588 36 Q604 36 604 52" stroke="#D4951A" stroke-width="4" stroke-linecap="round"/>
+      <path d="M36 748 Q36 764 52 764 L100 764 M540 764 L588 764 Q604 764 604 748" stroke="#D4951A" stroke-width="4" stroke-linecap="round"/>
+      <circle cx="42" cy="42" r="10" fill="url(#goldGrad)" stroke="#7A4E06" stroke-width="2"/><circle cx="40" cy="40" r="3.2" fill="#FFF8D6" opacity="0.9"/>
+<circle cx="598" cy="42" r="10" fill="url(#goldGrad)" stroke="#7A4E06" stroke-width="2"/><circle cx="596" cy="40" r="3.2" fill="#FFF8D6" opacity="0.9"/>
+<circle cx="42" cy="758" r="10" fill="url(#goldGrad)" stroke="#7A4E06" stroke-width="2"/><circle cx="40" cy="756" r="3.2" fill="#FFF8D6" opacity="0.9"/>
+<circle cx="598" cy="758" r="10" fill="url(#goldGrad)" stroke="#7A4E06" stroke-width="2"/><circle cx="596" cy="756" r="3.2" fill="#FFF8D6" opacity="0.9"/>
+    </g>
+    
+</svg>
