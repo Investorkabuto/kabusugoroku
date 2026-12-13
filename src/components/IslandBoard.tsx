@@ -18,6 +18,9 @@ const TILE_ICON_MAP: Record<TileType, string> = {
   card: '/assets/parts/game/tile_card.svg',
 };
 
+const BOARD_W = 1000;
+const BOARD_H = 750;
+
 export function IslandBoard({
   playerPosition,
   turnIndex,
@@ -34,13 +37,13 @@ export function IslandBoard({
 
   const playerNode = BOARD_NODE_MAP[playerPosition] ?? BOARD_NODES[0];
 
-  // Camera viewBox: Overview shows whole 1000x820 island; Follow zooms around player
-  const vw = overviewMode ? 1000 : 540;
-  const vh = overviewMode ? 840 : 620;
-  const rawCx = overviewMode ? 500 : playerNode.x - panOffset.x;
-  const rawCy = overviewMode ? 430 : playerNode.y - panOffset.y;
-  const vx = Math.max(0, Math.min(1000 - vw, rawCx - vw / 2));
-  const vy = Math.max(0, Math.min(840 - vh, rawCy - vh / 2));
+  // Camera viewBox: Overview shows whole 1000x750 4:3 island; Follow zooms around player
+  const vw = overviewMode ? BOARD_W : 520;
+  const vh = overviewMode ? BOARD_H : 580;
+  const rawCx = overviewMode ? BOARD_W / 2 : playerNode.x - panOffset.x;
+  const rawCy = overviewMode ? BOARD_H / 2 : playerNode.y - panOffset.y;
+  const vx = Math.max(0, Math.min(BOARD_W - vw, rawCx - vw / 2));
+  const vy = Math.max(0, Math.min(BOARD_H - vh, rawCy - vh / 2));
 
   const handlePointerDown = (e: React.PointerEvent<HTMLDivElement>) => {
     if (overviewMode) return;
@@ -58,7 +61,7 @@ export function IslandBoard({
     const dy = (e.clientY - dragRef.current.startY) * 1.4;
     setPanOffset({
       x: Math.max(-260, Math.min(260, dragRef.current.origX + dx)),
-      y: Math.max(-220, Math.min(220, dragRef.current.origY + dy)),
+      y: Math.max(-200, Math.min(200, dragRef.current.origY + dy)),
     });
   };
 
@@ -88,61 +91,30 @@ export function IslandBoard({
           viewBox={`${vx} ${vy} ${vw} ${vh}`}
           width="100%"
           height="100%"
-          preserveAspectRatio="xMidYMid slice"
-          style={{ transition: dragRef.current ? 'none' : 'all 0.28s ease-out' }}
+          preserveAspectRatio={overviewMode ? 'xMidYMid meet' : 'xMidYMid slice'}
+          style={{
+            background: '#2287cb',
+            transition: dragRef.current ? 'none' : 'all 0.28s ease-out',
+          }}
         >
           <defs>
-            <linearGradient id="seaGrad" x1="0" y1="0" x2="0" y2="1">
-              <stop offset="0%" stopColor="#3ba8e6" />
-              <stop offset="100%" stopColor="#1b74b8" />
-            </linearGradient>
-            <linearGradient id="islandGrad" x1="0" y1="0" x2="0" y2="1">
-              <stop offset="0%" stopColor="#a7e378" />
-              <stop offset="100%" stopColor="#6eb84c" />
-            </linearGradient>
-            <filter id="nodeShadow" x="-20%" y="-20%" width="140%" height="140%">
-              <feDropShadow dx="0" dy="4" stdDeviation="3" floodColor="#10341a" floodOpacity="0.35" />
+            <filter id="nodeShadow" x="-25%" y="-25%" width="150%" height="150%">
+              <feDropShadow dx="0" dy="3" stdDeviation="2.5" floodColor="#0d233a" floodOpacity="0.48" />
             </filter>
           </defs>
 
-          {/* Ocean background */}
-          <rect x="-100" y="-100" width="1200" height="1040" fill="url(#seaGrad)" />
-
-          {/* Decorative clouds / sea ripples */}
-          <g opacity="0.22" stroke="#ffffff" strokeWidth="3" fill="none" strokeLinecap="round">
-            <path d="M60 120 Q95 108 130 120" />
-            <path d="M840 110 Q885 96 930 110" />
-            <path d="M75 740 Q120 726 165 740" />
-            <path d="M820 760 Q870 746 920 760" />
-          </g>
-
-          {/* 2.5D Island Landmass */}
-          <path
-            d="M170 220 Q290 70 550 75 Q820 80 915 240 Q960 400 895 620 Q820 785 520 795 Q240 790 115 620 Q50 440 170 220 Z"
-            fill="#438038"
-            transform="translate(0, 18)"
-          />
-          <path
-            d="M170 220 Q290 70 550 75 Q820 80 915 240 Q960 400 895 620 Q820 785 520 795 Q240 790 115 620 Q50 440 170 220 Z"
-            fill="url(#islandGrad)"
-            stroke="#f5e6a8"
-            strokeWidth="12"
+          {/* Rich 2.5D Isometric Island Illustration */}
+          <image
+            href="/assets/board/island_map.jpg"
+            x="0"
+            y="0"
+            width={BOARD_W}
+            height={BOARD_H}
+            preserveAspectRatio="xMidYMid slice"
           />
 
-          {/* Inner bay water */}
-          <ellipse cx="520" cy="400" rx="95" ry="52" fill="#3daae6" stroke="#f5e6a8" strokeWidth="6" />
-
-          {/* Area labels */}
-          <g fontFamily="inherit" fontWeight="900" fontSize="18" fill="#1d4418" opacity="0.72">
-            <text x="640" y="92" textAnchor="middle">🏛️ 兜町金融街</text>
-            <text x="275" y="168" textAnchor="middle">🏙️ 渋谷テック</text>
-            <text x="215" y="702" textAnchor="middle">🎡 大阪マーケット</text>
-            <text x="530" y="446" textAnchor="middle">🏯 名古屋</text>
-            <text x="815" y="715" textAnchor="middle">🌐 世界市場ピア</text>
-          </g>
-
-          {/* Track edges */}
-          <g stroke="#fff8dc" strokeWidth="14" strokeLinecap="round" opacity="0.88">
+          {/* Subtle railway track overlay connecting the 48 nodes */}
+          <g stroke="rgba(255, 250, 224, 0.72)" strokeWidth="9" strokeLinecap="round">
             {BOARD_NODES.map((node) =>
               node.next.map((nextId) => {
                 const target = BOARD_NODE_MAP[nextId];
@@ -159,7 +131,7 @@ export function IslandBoard({
               })
             )}
           </g>
-          <g stroke="#8c6d46" strokeWidth="5" strokeDasharray="8 8" strokeLinecap="round">
+          <g stroke="rgba(122, 84, 42, 0.72)" strokeWidth="3.5" strokeDasharray="6 6" strokeLinecap="round">
             {BOARD_NODES.map((node) =>
               node.next.map((nextId) => {
                 const target = BOARD_NODE_MAP[nextId];
@@ -180,7 +152,7 @@ export function IslandBoard({
           {/* 48 Board Tiles */}
           {BOARD_NODES.map((node) => {
             const isChoice = branchChoices.includes(node.id);
-            const size = node.isLandmark ? 58 : 46;
+            const size = node.isLandmark ? 54 : 42;
             return (
               <g
                 key={node.id}
@@ -196,8 +168,8 @@ export function IslandBoard({
               >
                 {isChoice && (
                   <circle
-                    r={size * 0.72}
-                    fill="rgba(255, 224, 66, 0.45)"
+                    r={size * 0.74}
+                    fill="rgba(255, 224, 66, 0.55)"
                     stroke="#ffeb3b"
                     strokeWidth="5"
                   />
@@ -210,14 +182,14 @@ export function IslandBoard({
                   height={size}
                 />
                 {node.label && (
-                  <g transform={`translate(0, ${size / 2 + 13})`}>
+                  <g transform={`translate(0, ${size / 2 + 12})`}>
                     <rect
                       x="-48"
-                      y="-10"
+                      y="-9"
                       width="96"
                       height="18"
                       rx="9"
-                      fill="rgba(20, 54, 107, 0.88)"
+                      fill="rgba(16, 44, 90, 0.92)"
                       stroke="#f6c945"
                       strokeWidth="1.5"
                     />
@@ -238,7 +210,7 @@ export function IslandBoard({
           })}
 
           {/* Player 1 Token */}
-          <g transform={`translate(${playerNode.x}, ${playerNode.y - 34})`}>
+          <g transform={`translate(${playerNode.x}, ${playerNode.y - 32})`} filter="url(#nodeShadow)">
             <rect
               x="-24"
               y="-34"
@@ -254,10 +226,10 @@ export function IslandBoard({
             </text>
             <image
               href="/assets/parts/hud/hud_avatar_player1.svg"
-              x="-24"
+              x="-23"
               y="-14"
-              width="48"
-              height="48"
+              width="46"
+              height="46"
             />
           </g>
         </svg>
