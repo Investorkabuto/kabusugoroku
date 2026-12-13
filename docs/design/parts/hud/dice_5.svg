@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160" fill="none">
+
+<defs>
+  <linearGradient id="dieBody" x1="0.15" y1="0.05" x2="0.85" y2="0.95">
+    <stop offset="0%" stop-color="#FFFFFF"/>
+    <stop offset="55%" stop-color="#F7F5EE"/>
+    <stop offset="100%" stop-color="#DCD6C8"/>
+  </linearGradient>
+  <linearGradient id="dieSide" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#D5CEBE"/>
+    <stop offset="100%" stop-color="#9E9584"/>
+  </linearGradient>
+  <radialGradient id="dieFaceGlow" cx="30%" cy="22%" r="68%">
+    <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.95"/>
+    <stop offset="65%" stop-color="#F8F5EC" stop-opacity="0.2"/>
+    <stop offset="100%" stop-color="#C8C0AE" stop-opacity="0.35"/>
+  </radialGradient>
+  <radialGradient id="pipRed" cx="62%" cy="65%" r="65%">
+    <stop offset="0%" stop-color="#FF5247"/>
+    <stop offset="45%" stop-color="#D91E18"/>
+    <stop offset="100%" stop-color="#7A0B08"/>
+  </radialGradient>
+  <radialGradient id="pipBlack" cx="62%" cy="65%" r="65%">
+    <stop offset="0%" stop-color="#4A4E57"/>
+    <stop offset="50%" stop-color="#1E2128"/>
+    <stop offset="100%" stop-color="#090A0D"/>
+  </radialGradient>
+  <filter id="dieShadow" x="-12%" y="-10%" width="124%" height="130%">
+    <feDropShadow dx="0" dy="7" stdDeviation="6" flood-color="#1F1A12" flood-opacity="0.32"/>
+  </filter>
+</defs>
+
+  <g filter="url(#dieShadow)">
+    <!-- 3D bottom & side bevel -->
+    <rect x="18" y="24" width="124" height="124" rx="28" fill="url(#dieSide)" stroke="#8F8675" stroke-width="2"/>
+    <!-- Main ivory top face -->
+    <rect x="18" y="14" width="124" height="124" rx="28" fill="url(#dieBody)" stroke="#C7BFA9" stroke-width="2.5"/>
+    <!-- Recessed inner face highlight -->
+    <rect x="23" y="19" width="114" height="114" rx="23" fill="url(#dieFaceGlow)" stroke="#FFFFFF" stroke-width="2" opacity="0.9"/>
+    <!-- Soft glossy sheen on top-left corner -->
+    <path d="M38 22 L116 22 Q130 22 130 36 L130 42 Q82 54 28 42 L28 36 Q28 22 38 22 Z" fill="#FFFFFF" opacity="0.55"/>
+    <circle cx="49.2" cy="45.6" r="12.3" fill="#FFFFFF" opacity="0.85"/><circle cx="48" cy="44" r="11.5" fill="url(#pipBlack)"/><ellipse cx="51.0" cy="47.2" rx="3.2" ry="1.8" fill="#FFFFFF" opacity="0.22"/><circle cx="113.2" cy="45.6" r="12.3" fill="#FFFFFF" opacity="0.85"/><circle cx="112" cy="44" r="11.5" fill="url(#pipBlack)"/><ellipse cx="115.0" cy="47.2" rx="3.2" ry="1.8" fill="#FFFFFF" opacity="0.22"/><circle cx="81.2" cy="77.6" r="12.3" fill="#FFFFFF" opacity="0.85"/><circle cx="80" cy="76" r="11.5" fill="url(#pipBlack)"/><ellipse cx="83.0" cy="79.2" rx="3.2" ry="1.8" fill="#FFFFFF" opacity="0.22"/><circle cx="49.2" cy="109.6" r="12.3" fill="#FFFFFF" opacity="0.85"/><circle cx="48" cy="108" r="11.5" fill="url(#pipBlack)"/><ellipse cx="51.0" cy="111.2" rx="3.2" ry="1.8" fill="#FFFFFF" opacity="0.22"/><circle cx="113.2" cy="109.6" r="12.3" fill="#FFFFFF" opacity="0.85"/><circle cx="112" cy="108" r="11.5" fill="url(#pipBlack)"/><ellipse cx="115.0" cy="111.2" rx="3.2" ry="1.8" fill="#FFFFFF" opacity="0.22"/>
+  </g>
+</svg>

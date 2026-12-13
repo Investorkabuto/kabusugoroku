@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" fill="none">
+<defs>
+<linearGradient id="goldGrad" x1="0" y1="0" x2="0" y2="1">
+  <stop offset="0%" stop-color="#FFF3B0"/>
+  <stop offset="28%" stop-color="#F6C945"/>
+  <stop offset="72%" stop-color="#D4951A"/>
+  <stop offset="100%" stop-color="#9A640A"/>
+</linearGradient>
+<linearGradient id="goldInner" x1="0" y1="0" x2="1" y2="1">
+  <stop offset="0%" stop-color="#FCE38A"/>
+  <stop offset="50%" stop-color="#E5A924"/>
+  <stop offset="100%" stop-color="#B87A10"/>
+</linearGradient>
+<linearGradient id="creamBg" x1="0" y1="0" x2="0" y2="1">
+  <stop offset="0%" stop-color="#FFFDF5"/>
+  <stop offset="100%" stop-color="#F7EED7"/>
+</linearGradient>
+<filter id="softShadow" x="-10%" y="-10%" width="120%" height="125%">
+  <feDropShadow dx="0" dy="5" stdDeviation="5" flood-color="#2B1B06" flood-opacity="0.28"/>
+</filter>
+</defs>
+
+    <g filter="url(#softShadow)">
+      <!-- Left card (blue) -->
+      <g transform="rotate(-18 64 78)">
+        <rect x="34" y="22" width="56" height="82" rx="9" fill="#FFFFFF" stroke="#2457A6" stroke-width="4"/>
+        <rect x="41" y="29" width="42" height="68" rx="5" fill="#E3F0FF"/>
+        <polygon points="62,48 74,63 62,78 50,63" fill="#2B6BD1"/>
+      </g>
+      <!-- Right card (gold) -->
+      <g transform="rotate(18 64 78)">
+        <rect x="38" y="22" width="56" height="82" rx="9" fill="#FFFFFF" stroke="#C98810" stroke-width="4"/>
+        <rect x="45" y="29" width="42" height="68" rx="5" fill="#FFF7D6"/>
+        <circle cx="66" cy="63" r="13" fill="#E5A21A"/>
+      </g>
+      <!-- Center card (red) -->
+      <g>
+        <rect x="36" y="18" width="56" height="84" rx="9" fill="#FFFFFF" stroke="#C92A2A" stroke-width="4"/>
+        <rect x="43" y="25" width="42" height="70" rx="5" fill="#FFF0F0"/>
+        <path d="M64 46 C64 46 76 56 76 64 A7 7 0 0 1 64 69 A7 7 0 0 1 52 64 C52 56 64 46 64 46 Z" fill="#E03131"/>
+        <polygon points="64,65 59,77 69,77" fill="#E03131"/>
+      </g>
+    </g>
+    
+</svg>
